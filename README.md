@@ -108,16 +108,7 @@ Example: Total Sales is used as the primary measure for sales analysis.
 
 Brand Sales Contribution is calculated by comparing the selected brand's sales with total sales across all brands.
 
-## 📷 Dashboard Preview
 
-Screenshots of the four dashboard pages will be added here.
-
-| Dashboard Page | Preview |
-|---|---|
-| Executive Overview | `Screenshots/executive-overview.png` |
-| Product Performance | `Screenshots/product-performance.png` |
-| Customer & Geographic Insights | `Screenshots/customer-geographic-insights.png` |
-| Sales Trends & Time Analysis | `Screenshots/sales-trends-time-analysis.png` |
 
 ## 🚀 How to Use the Project
 
