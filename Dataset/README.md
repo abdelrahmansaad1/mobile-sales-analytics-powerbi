@@ -59,6 +59,7 @@ The dataset supports four analytical areas:
 2. **Product Performance:** Brand and model performance analysis.
 3. **Customer & Geographic Insights:** Customer activity and regional sales distribution.
 4. **Sales Trends & Time Analysis:** Historical sales trends and growth patterns.
+5. **Ask Mobilytics – AI-Powered Q&A:** AI-powered interactive Q&A which allows users to ask questions.
 
 ## 6. Tools & Technologies
 
