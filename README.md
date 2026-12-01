@@ -32,13 +32,13 @@ The main goal is to help business users understand sales performance, identify o
 
 The report is organized into four main analytical pages:
 
-### [1. Executive Overview](Screenshots/Executive-Overview.png)
+### 1. [Executive Overview](Screenshots/Executive-Overview.png)
 
 Provides a high-level summary of mobile sales performance through key performance indicators and overview visualizations.
 
 This page is designed to help decision-makers quickly understand the overall business performance.
 
-### [2. Product Performance]
+### 2. [Product Performance](Product-Performance.png)
 
 Focuses on analyzing sales across mobile brands and models.
 
@@ -49,7 +49,7 @@ Key analytical areas include:
 - Average product price.
 - Product-level sales comparisons.
 
-### 3. Customer & Geographic Insights
+### 3. [Customer & Geographic Insights](Customer-Geographic-Analysis.png)
 
 Explores customer-related sales information and geographic distribution.
 
@@ -58,7 +58,7 @@ The page helps identify:
 - Customer-related performance indicators.
 - Geographic patterns and potential market opportunities.
 
-### 4. Sales Trends & Time Analysis
+### 4. [Sales Trends & Time Analysis](Sales-Trends-Time-Analysis.png)
 
 Analyzes sales performance over time.
 
@@ -68,7 +68,7 @@ The page is designed to help users:
 - Explore changes in sales performance.
 - Evaluate forecasting opportunities.
 
-### 5. Ask Mobilytics – AI-Powered Q&A
+### 5. [Ask Mobilytics – AI-Powered Q&A](Ask-Mobilytics.png)
 
 An AI-powered interactive Q&A page that allows users to ask questions about mobile sales data using natural language and receive data-driven insights.
 
