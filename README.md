@@ -38,7 +38,7 @@ Provides a high-level summary of mobile sales performance through key performanc
 
 This page is designed to help decision-makers quickly understand the overall business performance.
 
-### 2. Product Performance
+### [2. Product Performance]
 
 Focuses on analyzing sales across mobile brands and models.
 
