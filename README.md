@@ -32,7 +32,7 @@ The main goal is to help business users understand sales performance, identify o
 
 The report is organized into four main analytical pages:
 
-### [1. Executive Overview](Screenshots/Executive Overview.png)
+### [1. Executive Overview](Screenshots/ExecutiveOverview.png)
 
 Provides a high-level summary of mobile sales performance through key performance indicators and overview visualizations.
 
